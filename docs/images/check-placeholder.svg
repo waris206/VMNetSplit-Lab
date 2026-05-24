@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="CLI check screenshot placeholder">
+  <rect width="960" height="540" fill="#111827"/>
+  <rect x="48" y="48" width="864" height="444" rx="8" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+  <circle cx="82" cy="82" r="8" fill="#ef4444"/>
+  <circle cx="108" cy="82" r="8" fill="#f59e0b"/>
+  <circle cx="134" cy="82" r="8" fill="#22c55e"/>
+  <text x="72" y="145" fill="#e5e7eb" font-family="Consolas, monospace" font-size="28">python vmnetsplit.py check --label vm</text>
+  <text x="72" y="205" fill="#93c5fd" font-family="Consolas, monospace" font-size="24">Wrote JSON report: reports/vmnetsplit_vm_...</text>
+  <text x="72" y="255" fill="#93c5fd" font-family="Consolas, monospace" font-size="24">Wrote Markdown report: reports/vmnetsplit_vm_...</text>
+  <text x="72" y="315" fill="#bbf7d0" font-family="Consolas, monospace" font-size="24">Local IP: 10.0.2.15</text>
+  <text x="72" y="365" fill="#bbf7d0" font-family="Consolas, monospace" font-size="24">Public IP: 203.0.113.25</text>
+  <text x="72" y="445" fill="#64748b" font-family="Arial, sans-serif" font-size="20">Placeholder: replace with a real terminal screenshot if desired.</text>
+</svg>

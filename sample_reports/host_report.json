@@ -1,0 +1,30 @@
+{
+  "label": "host",
+  "network": {
+    "default_gateway": "192.168.1.1",
+    "dns_resolvers": [
+      "192.168.1.1"
+    ],
+    "interfaces": [
+      {
+        "ipv4": [
+          "192.168.1.20"
+        ],
+        "mac": "00-11-22-33-44-55",
+        "name": "Ethernet adapter Wi-Fi",
+        "status": "connected"
+      }
+    ],
+    "local_ip": "192.168.1.20",
+    "public_ip": "198.51.100.10",
+    "public_ip_endpoint": "https://api.ipify.org?format=json",
+    "public_ip_error": null
+  },
+  "schema": "vmnetsplit.report.v1",
+  "system": {
+    "hostname": "HOST-LAB",
+    "platform": "Windows-11",
+    "python": "3.12.0"
+  },
+  "generated_at_utc": "2026-05-24T12:00:00+00:00"
+}

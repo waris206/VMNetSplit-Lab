@@ -1,0 +1,10 @@
+[project]
+name = "vmnetsplit-lab"
+version = "0.1.0"
+description = "Defensive toolkit for checking host and VM network separation."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,30 @@
+{
+  "label": "vm",
+  "network": {
+    "default_gateway": "10.0.2.2",
+    "dns_resolvers": [
+      "10.8.0.1"
+    ],
+    "interfaces": [
+      {
+        "ipv4": [
+          "10.0.2.15"
+        ],
+        "mac": "08-00-27-AA-BB-CC",
+        "name": "Ethernet adapter Ethernet",
+        "status": "connected"
+      }
+    ],
+    "local_ip": "10.0.2.15",
+    "public_ip": "203.0.113.25",
+    "public_ip_endpoint": "https://api.ipify.org?format=json",
+    "public_ip_error": null
+  },
+  "schema": "vmnetsplit.report.v1",
+  "system": {
+    "hostname": "VM-LAB",
+    "platform": "Ubuntu-24.04",
+    "python": "3.12.0"
+  },
+  "generated_at_utc": "2026-05-24T12:05:00+00:00"
+}

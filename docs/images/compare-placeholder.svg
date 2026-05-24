@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Comparison screenshot placeholder">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="48" y="48" width="864" height="444" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="72" y="112" fill="#0f172a" font-family="Arial, sans-serif" font-size="34" font-weight="700">VMNetSplit Comparison</text>
+  <rect x="72" y="145" width="180" height="48" rx="6" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="100" y="177" fill="#166534" font-family="Arial, sans-serif" font-size="22" font-weight="700">Status: pass</text>
+  <line x1="72" y1="235" x2="888" y2="235" stroke="#cbd5e1"/>
+  <text x="72" y="275" fill="#334155" font-family="Arial, sans-serif" font-size="22">Public IP</text>
+  <text x="360" y="275" fill="#334155" font-family="Arial, sans-serif" font-size="22">198.51.100.10</text>
+  <text x="640" y="275" fill="#334155" font-family="Arial, sans-serif" font-size="22">203.0.113.25</text>
+  <text x="820" y="275" fill="#16a34a" font-family="Arial, sans-serif" font-size="22">differs</text>
+  <text x="72" y="330" fill="#334155" font-family="Arial, sans-serif" font-size="22">Local IP</text>
+  <text x="360" y="330" fill="#334155" font-family="Arial, sans-serif" font-size="22">192.168.1.20</text>
+  <text x="640" y="330" fill="#334155" font-family="Arial, sans-serif" font-size="22">10.0.2.15</text>
+  <text x="820" y="330" fill="#16a34a" font-family="Arial, sans-serif" font-size="22">differs</text>
+  <text x="72" y="445" fill="#64748b" font-family="Arial, sans-serif" font-size="20">Placeholder: replace with a real rendered report screenshot if desired.</text>
+</svg>
